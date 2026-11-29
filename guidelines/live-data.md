@@ -92,9 +92,14 @@ chart, chip and row. Values are tokens, never hex.
   rule and node. The segmented control 全部 / 活跃 / 已结束 / 失败 sits
   beside the field.
 - **L17** Columns, in this order: status stripe, time, source, host, rule,
-  policy chip, bytes, duration, timeline. Rule text truncates at the
-  end with the full text in a tooltip; host never truncates before
-  rule does.
+  policy chip, bytes, duration, timeline. Time is 24-hour `HH:mm:ss` in
+  tabular digits. The table never scrolls sideways: when the list pane is
+  narrow (an open inspector, a small window), columns drop in this order —
+  timeline, then duration, then rule — and the dropped values stay in the
+  inspector. Stripe, time, host, policy and bytes are always shown. Rule
+  text shows as type and value separated by a space and truncates at the
+  end with the full text in a tooltip; host never truncates before rule
+  does. A hostname never wraps; it truncates in the middle.
 - **L18** The timeline column draws each connection as a bar between its
   start and end on the time range of the visible rows. An active connection
   reaches the right edge at full opacity; an ended one is drawn at 60%; a
