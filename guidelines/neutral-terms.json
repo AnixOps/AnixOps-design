@@ -17,6 +17,7 @@
     "*.png", "*.jpg", "*.jpeg", "*.gif", "*.ico", "*.icns", "*.webp", "*.pdf", "*.ttf", "*.otf", "*.woff", "*.woff2",
     "**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.ico", "**/*.icns", "**/*.webp", "**/*.pdf", "**/*.ttf", "**/*.otf", "**/*.woff", "**/*.woff2",
     ".github/scripts/neutral_terms.py", ".github/scripts/neutral-terms.json",
-    "scripts/neutral_terms.py", "guidelines/neutral-terms.json", "guidelines/terminology.md"
+    "scripts/neutral_terms.py", "guidelines/neutral-terms.json", "guidelines/terminology.md",
+    "guidelines/rules.json", "**/guidelines/rules.json"
   ]
 }
