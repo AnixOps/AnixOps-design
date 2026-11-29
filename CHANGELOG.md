@@ -21,6 +21,7 @@ All notable changes to AnixOps Design. Versions follow
 
 ### Added
 
+- `guidelines/live-data.md`: rules L1–L25 for live-traffic pages: the activity page (context line, mirrored throughput chart with event markers, latency drawn as a path, 24-hour proxy/direct ribbon, rule hits, events) and the request page (source column, filter tokens, column order, timeline column, status stripe) with an inspector that explains the route decision. Colour meanings map to existing tokens; no token changes.
 - `legal/terms.zh-CN.md` 2.2.0: section 1 gains 「提供地区」. The AnixOps
   Net client is not offered in mainland China: no official builds, updates,
   store listings or promotion there, and the download channels we run do
