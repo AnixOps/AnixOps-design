@@ -35,7 +35,8 @@ renumbered, so a review and a CI failure can cite it.
   grouped list or form, or a card on `--bg-elevated` with `--radius-md`.
   A page is never a stack of full-width bands. A notice inside a list is a
   row of its section with a coloured icon (F2), not a full-width tinted band
-  across the list.
+  across the list. On macOS main windows a list of objects is a table
+  ([macos-structure](macos-structure.md) X3), not a card.
 - **G5** Inside one section every separator starts at the same inset: the
   leading edge of the row text when rows have leading icons or controls,
   otherwise the section's content inset, and they all end at the same

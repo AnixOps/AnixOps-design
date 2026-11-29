@@ -964,74 +964,74 @@
     {
       "id": "macos-structure:X1",
       "file": "guidelines/macos-structure.md",
-      "section": "1. 窗口骨架",
-      "text": "主窗口用 NavigationSplitView：侧栏、内容、可选检查器（.inspector）。"
+      "section": "1. Window frame",
+      "text": "The main window is a NavigationSplitView: sidebar, content and an optional inspector (.inspector)."
     },
     {
       "id": "macos-structure:X10",
       "file": "guidelines/macos-structure.md",
-      "section": "4. 交互、尺寸与密度",
-      "text": "窗口尺寸：主窗口默认 1240×800，最小 900×560。"
+      "section": "4. Interaction, size and density",
+      "text": "Window size: the main window opens at 1240×800 and its minimum is 900×560."
     },
     {
       "id": "macos-structure:X11",
       "file": "guidelines/macos-structure.md",
-      "section": "4. 交互、尺寸与密度",
-      "text": "密度：正文 13 pt（.body），表格行高 24 pt，分组表单行高不超过 28 pt； 不按触控尺寸放大点击区域。"
+      "section": "4. Interaction, size and density",
+      "text": "Density: body text is 13 pt (.body), table rows use the system medium row height of 28 pt (density N7), and rows of grouped forms are at most 28 pt."
     },
     {
       "id": "macos-structure:X12",
       "file": "guidelines/macos-structure.md",
-      "section": "4. 交互、尺寸与密度",
-      "text": "菜单与快捷键：每个工具栏操作在菜单栏都有对应命令和快捷键（keyboard K17、K3）， 侧栏顶层项可用 ⌘1 … ⌘9 切换（keyboard 第 3 节）。"
+      "section": "4. Interaction, size and density",
+      "text": "Menus and shortcuts: every toolbar action has a command and a shortcut in the menu bar (keyboard.md K17 and K3), and the top-level sidebar items switch with ⌘1 … ⌘9 (keyboard.md section 3)."
     },
     {
       "id": "macos-structure:X2",
       "file": "guidelines/macos-structure.md",
-      "section": "1. 窗口骨架",
-      "text": "主窗口内容区不设最大宽度：不得用 .frame(maxWidth: 常数) 把内容封顶并居中， 表格和表单随窗口填满。"
+      "section": "1. Window frame",
+      "text": "The content area has no maximum width: it is never capped and centred with .frame(maxWidth: <constant>); tables and forms fill the window."
     },
     {
       "id": "macos-structure:X3",
       "file": "guidelines/macos-structure.md",
-      "section": "2. 内容",
-      "text": "两列以上的同类对象（节点、策略组、规则、规则集、成员、子网、请求、事件） 用 SwiftUI Table：支持列排序、调列宽、多选、⌘A。"
+      "section": "2. Content",
+      "text": "Two or more columns of like objects (nodes, policy groups, rules, rule sets, members, subnets, requests, events) are a SwiftUI Table with sortable columns, resizable column widths, multiple selection and ⌘A."
     },
     {
       "id": "macos-structure:X4",
       "file": "guidelines/macos-structure.md",
-      "section": "2. 内容",
-      "text": "详情与编辑在右侧检查器：选中表格行后检查器显示详情并就地编辑。"
+      "section": "2. Content",
+      "text": "Detail and editing live in the right-hand inspector: selecting a table row shows its details there and edits happen in place."
     },
     {
       "id": "macos-structure:X5",
       "file": "guidelines/macos-structure.md",
-      "section": "3. 工具栏、状态栏与设置",
-      "text": "页面级操作（测试延迟、更新订阅、新建、筛选、检查器开关）和搜索放进窗口工具栏， 搜索用 .searchable；内容区不放页面级按钮行。"
+      "section": "3. Toolbar, settings, overview and status bar",
+      "text": "Page-level actions (test latency, update subscription, new, filter, inspector toggle) and search are in the window toolbar, with search as .searchable; the content area has no row of page-level buttons."
     },
     {
       "id": "macos-structure:X6",
       "file": "guidelines/macos-structure.md",
-      "section": "3. 工具栏、状态栏与设置",
-      "text": "设置是独立窗口：用 Settings {} 场景，⌘, 打开。"
+      "section": "3. Toolbar, settings, overview and status bar",
+      "text": "Settings are a window of their own: a Settings {} scene opened with ⌘,."
     },
     {
       "id": "macos-structure:X7",
       "file": "guidelines/macos-structure.md",
-      "section": "2. 内容",
-      "text": "概览页紧凑：不使用深色大卡片或渐变主视觉。"
+      "section": "3. Toolbar, settings, overview and status bar",
+      "text": "The overview is compact: no dark hero card and no gradient."
     },
     {
       "id": "macos-structure:X8",
       "file": "guidelines/macos-structure.md",
-      "section": "3. 工具栏、状态栏与设置",
-      "text": "表格页底部可有一条状态栏，显示选中计数与汇总（如「已选 1 项」、订阅用量）： 高度 28 pt，文字用 .footnote。"
+      "section": "3. Toolbar, settings, overview and status bar",
+      "text": "A table page may have a status bar at the bottom showing the selection count and totals, such as \"已选 1 项\" and subscription usage."
     },
     {
       "id": "macos-structure:X9",
       "file": "guidelines/macos-structure.md",
-      "section": "4. 交互、尺寸与密度",
-      "text": "Mac 交互完整：表格行有右键菜单（与工具栏、检查器里的操作一致），Delete 键 删除（.onDeleteCommand；删除仍按 actions D1–D2 确认），行有悬停高亮；主窗口接受拖入 订阅链接或配置文件来导入；Mac 上不得出现 .swipeActions。"
+      "section": "4. Interaction, size and density",
+      "text": "Mac interaction is complete: table rows have a context menu that matches the toolbar and inspector actions, the Delete key deletes (.onDeleteCommand; deletion is still confirmed as in actions.md D1 and D2), and rows highlight on hover."
     },
     {
       "id": "motion:M1",
