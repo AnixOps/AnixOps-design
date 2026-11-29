@@ -22,7 +22,7 @@ rules.
 | [`tokens/tokens.json`](tokens/tokens.json) | Source of truth in [W3C Design Tokens](https://design-tokens.github.io/community-group/format/) format: colour (light and dark), terminal palette, type scale, spacing, size, radius, shadow, motion, z-index, breakpoints |
 | [`tokens/`](tokens/) | Generated per platform: `css/`, `tailwind/` (v3 preset, v4 theme), `element-plus/`, `flutter/`, `go/anixops/` (Go module), `rust/`. Do not edit by hand |
 | [`fonts/inter/`](fonts/inter/) | Self-hosted Inter (variable, Latin subset) with `@font-face` CSS; SIL OFL 1.1 |
-| [`guidelines/`](guidelines/) | Principles, colour, typography, layout, density, live data (activity and request pages), actions and hierarchy, motion, keyboard, iconography, voice and tone, neutral terminology, accessibility, naming, terminal, platforms, adoption |
+| [`guidelines/`](guidelines/) | Principles, colour, typography, layout, density, live data (activity and request pages), alignment of native controls, margins and rows, actions and hierarchy, motion, keyboard, iconography, voice and tone, neutral terminology, accessibility, naming, terminal, platforms, adoption |
 | [`legal/`](legal/) | The baseline user agreement, acceptable use policy and disclaimer (Simplified Chinese) that every product's `TERMS.md` follows |
 | [`scripts/`](scripts/) | `build-tokens.py` (tokens → every platform), `contrast.py` (WCAG table), `build-assets.mjs` (SVG and raster assets), `theme/` (version themes) |
 
