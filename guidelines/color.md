@@ -16,7 +16,7 @@
 4. **The brand gradient only for brand moments**: the logo glyph, login
    backdrop, user home hero numbers. Never on controls or text.
 5. **Filled controls use `-fill` tokens.** `--accent-fill` and
-   `--danger-fill` exist because the dark text colours (`#8994F8`, `#FF6D62`)
+   `--danger-fill` exist because the dark text colours (`#98A2FA`, `#FF776C`)
    are too light for white text.
 6. **Dark mode is pure black** (`#000`) with `#1C1C1E` cards; layers are
    separated by a 1px highlight edge, not heavier shadows.
@@ -25,6 +25,11 @@
    (its own `-soft` fill), a control or a sidebar (`--fill-1`, `--fill-2`).
    `--label-1/2`, `--accent` and the status colours reach 4.5:1 on each of
    these fills over each background; the table below checks every pair.
+   The terminal text selection (`--selection`) is a stronger fill than a
+   selected row (dark: 34% against 22% indigo over `--bg`, 1.66:1 and 1.3:1
+   against the surface), because it sits directly behind running text and
+   has no row edge to help. The default, dim and coloured ANSI foregrounds
+   keep 4.5:1 / 3:1 on it.
 8. **Charts** use `--chart-1` … `--chart-8` in order; every series colour is at
    least 3:1 against the card.
 
@@ -148,54 +153,54 @@ Targets: 4.5:1 for text, 3:1 for large text, UI boundaries and chart marks.
 | dark | label-3 `#8E8E93` | bg `#000000` | 6.44:1 | 3.0:1 | pass |
 | dark | label-3 `#8E8E93` | bg-elevated `#1C1C1E` | 5.22:1 | 3.0:1 | pass |
 | dark | label-3 `#8E8E93` | bg-grouped `#111113` | 5.78:1 | 3.0:1 | pass |
-| dark | accent `#8994F8` | bg `#000000` | 7.66:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | bg-elevated `#1C1C1E` | 6.20:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | bg-grouped `#111113` | 6.88:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | bg `#000000` | 8.88:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | bg-elevated `#1C1C1E` | 7.20:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | bg-grouped `#111113` | 7.98:1 | 4.5:1 | pass |
 | dark | success `#30D158` | bg `#000000` | 10.39:1 | 4.5:1 | pass |
 | dark | success `#30D158` | bg-elevated `#1C1C1E` | 8.42:1 | 4.5:1 | pass |
 | dark | success `#30D158` | bg-grouped `#111113` | 9.33:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | bg `#000000` | 10.22:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | bg-elevated `#1C1C1E` | 8.28:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | bg-grouped `#111113` | 9.18:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | bg `#000000` | 7.62:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | bg-elevated `#1C1C1E` | 6.17:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | bg-grouped `#111113` | 6.84:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | bg `#000000` | 8.11:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | bg-elevated `#1C1C1E` | 6.57:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | bg-grouped `#111113` | 7.28:1 | 4.5:1 | pass |
 | dark | label-1 `#F5F5F7` | fill-1/bg `#131314` | 17.05:1 | 4.5:1 | pass |
 | dark | label-1 `#F5F5F7` | fill-1/bg-elevated `#2B2B2E` | 12.96:1 | 4.5:1 | pass |
 | dark | label-1 `#F5F5F7` | fill-1/bg-grouped `#212124` | 14.75:1 | 4.5:1 | pass |
 | dark | label-1 `#F5F5F7` | fill-2/bg `#1D1D1F` | 15.46:1 | 4.5:1 | pass |
 | dark | label-1 `#F5F5F7` | fill-2/bg-elevated `#323236` | 11.72:1 | 4.5:1 | pass |
 | dark | label-1 `#F5F5F7` | fill-2/bg-grouped `#2A2A2D` | 13.14:1 | 4.5:1 | pass |
-| dark | label-1 `#F5F5F7` | accent-soft/bg `#17192D` | 15.89:1 | 4.5:1 | pass |
-| dark | label-1 `#F5F5F7` | accent-soft/bg-elevated `#2E3045` | 11.87:1 | 4.5:1 | pass |
-| dark | label-1 `#F5F5F7` | accent-soft/bg-grouped `#25273C` | 13.45:1 | 4.5:1 | pass |
+| dark | label-1 `#F5F5F7` | accent-soft/bg `#1C1F37` | 14.83:1 | 4.5:1 | pass |
+| dark | label-1 `#F5F5F7` | accent-soft/bg-elevated `#32354E` | 10.99:1 | 4.5:1 | pass |
+| dark | label-1 `#F5F5F7` | accent-soft/bg-grouped `#2A2C45` | 12.49:1 | 4.5:1 | pass |
 | dark | label-2 `#A1A1A6` | fill-1/bg `#131314` | 7.22:1 | 4.5:1 | pass |
 | dark | label-2 `#A1A1A6` | fill-1/bg-elevated `#2B2B2E` | 5.49:1 | 4.5:1 | pass |
 | dark | label-2 `#A1A1A6` | fill-1/bg-grouped `#212124` | 6.24:1 | 4.5:1 | pass |
 | dark | label-2 `#A1A1A6` | fill-2/bg `#1D1D1F` | 6.54:1 | 4.5:1 | pass |
 | dark | label-2 `#A1A1A6` | fill-2/bg-elevated `#323236` | 4.96:1 | 4.5:1 | pass |
 | dark | label-2 `#A1A1A6` | fill-2/bg-grouped `#2A2A2D` | 5.56:1 | 4.5:1 | pass |
-| dark | label-2 `#A1A1A6` | accent-soft/bg `#17192D` | 6.73:1 | 4.5:1 | pass |
-| dark | label-2 `#A1A1A6` | accent-soft/bg-elevated `#2E3045` | 5.02:1 | 4.5:1 | pass |
-| dark | label-2 `#A1A1A6` | accent-soft/bg-grouped `#25273C` | 5.69:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | fill-1/bg `#131314` | 6.77:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | fill-1/bg-elevated `#2B2B2E` | 5.15:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | fill-1/bg-grouped `#212124` | 5.85:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | fill-2/bg `#1D1D1F` | 6.14:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | fill-2/bg-elevated `#323236` | 4.65:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | fill-2/bg-grouped `#2A2A2D` | 5.22:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | accent-soft/bg `#17192D` | 6.31:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | accent-soft/bg-elevated `#2E3045` | 4.71:1 | 4.5:1 | pass |
-| dark | accent `#8994F8` | accent-soft/bg-grouped `#25273C` | 5.34:1 | 4.5:1 | pass |
+| dark | label-2 `#A1A1A6` | accent-soft/bg `#1C1F37` | 6.28:1 | 4.5:1 | pass |
+| dark | label-2 `#A1A1A6` | accent-soft/bg-elevated `#32354E` | 4.65:1 | 4.5:1 | pass |
+| dark | label-2 `#A1A1A6` | accent-soft/bg-grouped `#2A2C45` | 5.29:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | fill-1/bg `#131314` | 7.86:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | fill-1/bg-elevated `#2B2B2E` | 5.97:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | fill-1/bg-grouped `#212124` | 6.79:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | fill-2/bg `#1D1D1F` | 7.12:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | fill-2/bg-elevated `#323236` | 5.40:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | fill-2/bg-grouped `#2A2A2D` | 6.05:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | accent-soft/bg `#1C1F37` | 6.83:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | accent-soft/bg-elevated `#32354E` | 5.06:1 | 4.5:1 | pass |
+| dark | accent `#98A2FA` | accent-soft/bg-grouped `#2A2C45` | 5.75:1 | 4.5:1 | pass |
 | dark | success `#30D158` | fill-1/bg `#131314` | 9.18:1 | 4.5:1 | pass |
 | dark | success `#30D158` | fill-1/bg-elevated `#2B2B2E` | 6.98:1 | 4.5:1 | pass |
 | dark | success `#30D158` | fill-1/bg-grouped `#212124` | 7.94:1 | 4.5:1 | pass |
 | dark | success `#30D158` | fill-2/bg `#1D1D1F` | 8.32:1 | 4.5:1 | pass |
 | dark | success `#30D158` | fill-2/bg-elevated `#323236` | 6.31:1 | 4.5:1 | pass |
 | dark | success `#30D158` | fill-2/bg-grouped `#2A2A2D` | 7.08:1 | 4.5:1 | pass |
-| dark | success `#30D158` | accent-soft/bg `#17192D` | 8.56:1 | 4.5:1 | pass |
-| dark | success `#30D158` | accent-soft/bg-elevated `#2E3045` | 6.39:1 | 4.5:1 | pass |
-| dark | success `#30D158` | accent-soft/bg-grouped `#25273C` | 7.24:1 | 4.5:1 | pass |
+| dark | success `#30D158` | accent-soft/bg `#1C1F37` | 7.99:1 | 4.5:1 | pass |
+| dark | success `#30D158` | accent-soft/bg-elevated `#32354E` | 5.92:1 | 4.5:1 | pass |
+| dark | success `#30D158` | accent-soft/bg-grouped `#2A2C45` | 6.72:1 | 4.5:1 | pass |
 | dark | success `#30D158` | success-soft/bg `#08210E` | 8.42:1 | 4.5:1 | pass |
 | dark | success `#30D158` | success-soft/bg-elevated `#1F3927` | 6.21:1 | 4.5:1 | pass |
 | dark | success `#30D158` | success-soft/bg-grouped `#16301E` | 7.04:1 | 4.5:1 | pass |
@@ -205,24 +210,37 @@ Targets: 4.5:1 for text, 3:1 for large text, UI boundaries and chart marks.
 | dark | warning `#FF9F0A` | fill-2/bg `#1D1D1F` | 8.19:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | fill-2/bg-elevated `#323236` | 6.21:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | fill-2/bg-grouped `#2A2A2D` | 6.96:1 | 4.5:1 | pass |
-| dark | warning `#FF9F0A` | accent-soft/bg `#17192D` | 8.42:1 | 4.5:1 | pass |
-| dark | warning `#FF9F0A` | accent-soft/bg-elevated `#2E3045` | 6.29:1 | 4.5:1 | pass |
-| dark | warning `#FF9F0A` | accent-soft/bg-grouped `#25273C` | 7.12:1 | 4.5:1 | pass |
+| dark | warning `#FF9F0A` | accent-soft/bg `#1C1F37` | 7.85:1 | 4.5:1 | pass |
+| dark | warning `#FF9F0A` | accent-soft/bg-elevated `#32354E` | 5.82:1 | 4.5:1 | pass |
+| dark | warning `#FF9F0A` | accent-soft/bg-grouped `#2A2C45` | 6.61:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | warning-soft/bg `#291902` | 8.28:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | warning-soft/bg-elevated `#40311B` | 6.11:1 | 4.5:1 | pass |
 | dark | warning `#FF9F0A` | warning-soft/bg-grouped `#372812` | 6.93:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | fill-1/bg `#131314` | 6.73:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | fill-1/bg-elevated `#2B2B2E` | 5.12:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | fill-1/bg-grouped `#212124` | 5.82:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | fill-2/bg `#1D1D1F` | 6.10:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | fill-2/bg-elevated `#323236` | 4.63:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | fill-2/bg-grouped `#2A2A2D` | 5.19:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | accent-soft/bg `#17192D` | 6.28:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | accent-soft/bg-elevated `#2E3045` | 4.69:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | accent-soft/bg-grouped `#25273C` | 5.31:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | danger-soft/bg `#290B09` | 6.65:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | danger-soft/bg-elevated `#402322` | 5.14:1 | 4.5:1 | pass |
-| dark | danger `#FF6D62` | danger-soft/bg-grouped `#371919` | 5.79:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | fill-1/bg `#131314` | 7.17:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | fill-1/bg-elevated `#2B2B2E` | 5.45:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | fill-1/bg-grouped `#212124` | 6.20:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | fill-2/bg `#1D1D1F` | 6.50:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | fill-2/bg-elevated `#323236` | 4.93:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | fill-2/bg-grouped `#2A2A2D` | 5.52:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | accent-soft/bg `#1C1F37` | 6.23:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | accent-soft/bg-elevated `#32354E` | 4.62:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | accent-soft/bg-grouped `#2A2C45` | 5.25:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | danger-soft/bg `#290B09` | 7.07:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | danger-soft/bg-elevated `#402322` | 5.47:1 | 4.5:1 | pass |
+| dark | danger `#FF776C` | danger-soft/bg-grouped `#371919` | 6.16:1 | 4.5:1 | pass |
+| dark | label-1 `#F5F5F7` | selection/bg `#2C3054` | 11.63:1 | 4.5:1 | pass |
+| dark | label-2 `#A1A1A6` | selection/bg `#2C3054` | 4.92:1 | 4.5:1 | pass |
+| dark | label-3 `#8E8E93` | selection/bg `#2C3054` | 3.88:1 | 3.0:1 | pass |
+| dark | accent `#98A2FA` | selection/bg `#2C3054` | 5.36:1 | 3.0:1 | pass |
+| dark | accent-hover `#A4ACFB` | selection/bg `#2C3054` | 5.95:1 | 3.0:1 | pass |
+| dark | success `#30D158` | selection/bg `#2C3054` | 6.27:1 | 3.0:1 | pass |
+| dark | warning `#FF9F0A` | selection/bg `#2C3054` | 6.16:1 | 3.0:1 | pass |
+| dark | danger `#FF776C` | selection/bg `#2C3054` | 4.89:1 | 3.0:1 | pass |
+| dark | chart-2 `#22D3EE` | selection/bg `#2C3054` | 7.01:1 | 3.0:1 | pass |
+| dark | chart-3 `#A78BFA` | selection/bg `#2C3054` | 4.65:1 | 3.0:1 | pass |
+| dark | chart-4 `#F472B6` | selection/bg `#2C3054` | 4.78:1 | 3.0:1 | pass |
+| dark | chart-6 `#FACC15` | selection/bg `#2C3054` | 8.27:1 | 3.0:1 | pass |
+| dark | chart-7 `#4ADE80` | selection/bg `#2C3054` | 7.27:1 | 3.0:1 | pass |
 | dark | on-accent `#FFFFFF` | accent-fill `#5B63E6` | 4.80:1 | 4.5:1 | pass |
 | dark | on-accent `#FFFFFF` | accent-fill-hover `#5058DC` | 5.57:1 | 4.5:1 | pass |
 | dark | on-danger `#FFFFFF` | danger-fill `#E0242F` | 4.71:1 | 4.5:1 | pass |
@@ -236,8 +254,8 @@ Targets: 4.5:1 for text, 3:1 for large text, UI boundaries and chart marks.
 | dark | chart-7 `#4ADE80` | bg-elevated `#1C1C1E` | 9.76:1 | 3.0:1 | pass |
 | dark | chart-8 `#8E8E93` | bg-elevated `#1C1C1E` | 5.22:1 | 3.0:1 | pass |
 | light | `#FFFFFF` | accent `#4753E8` | 5.72:1 | 4.5:1 | pass |
-| dark | `#FFFFFF` | accent `#8994F8` | 2.74:1 | — | info only |
-| dark | `#000000` | accent `#8994F8` | 7.66:1 | — | info only |
+| dark | `#FFFFFF` | accent `#98A2FA` | 2.36:1 | — | info only |
+| dark | `#000000` | accent `#98A2FA` | 8.88:1 | — | info only |
 | light | brand.gradient-start `#0EA5E9` | `#FFFFFF` | 2.77:1 | — | info only |
 | light | brand.gradient-end `#6366F1` | `#FFFFFF` | 4.47:1 | — | info only |
 | light | `#FFFFFF` | brand.gradient-start `#0EA5E9` | 2.77:1 | — | info only |
@@ -309,6 +327,6 @@ nearest one to its truecolor value.
 | `--label-3` on light backgrounds | 3.33–3.62:1 | Non-essential text ≥ 14 px only (placeholders, secondary timestamps) |
 | Chart colours, `--accent-fill` as a boundary | 3.26–5.26:1 vs 3:1 target | Graphics and control boundaries, not text |
 | White on `#0EA5E9` / `#6366F1` | 2.77 / 4.47:1 | Not used for text. Since 1.1.0 the logo puts the gradient on the glyph over slate `#0F172A`, checked at ≥ 3:1 (the last three rows of the table above) |
-| White on dark `#8994F8` | 2.74:1 | Not used: dark filled buttons use `--accent-fill` `#5B63E6` |
+| White on dark `#98A2FA` | 2.74:1 | Not used: dark filled buttons use `--accent-fill` `#5B63E6` |
 | Amber `#F59E0B` on white | 2.15:1 | Illustrations in dark contexts only |
 | `#1E8E3E` on white | 4.21:1 | Not used: replaced by `#1A7537` |

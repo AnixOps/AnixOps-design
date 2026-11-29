@@ -14,7 +14,7 @@ remaps.
 
 | Role | Light truecolor | Dark truecolor | 256 light | 256 dark | ANSI 16 | Use |
 |---|---|---|---|---|---|---|
-| accent | `#4F5BE8` | `#818CF8` | 62 | 105 | 4 blue | Selection, prompts, links, the focused pane |
+| accent | `#4F5BE8` | `#818CF8` | 62 | 105 | 4 blue | Selection (the selected text itself is filled with `--selection`), prompts, links, the focused pane |
 | success | `#1A7F37` | `#30D158` | 29 | 41 | 2 green | `✓ done`, healthy status |
 | warning | `#B25000` | `#FF9F0A` | 130 | 214 | 3 yellow | Degraded, deprecated flags |
 | danger | `#D70015` | `#FF453A` | 160 | 203 | 1 red | Errors, failed checks, destructive prompts |

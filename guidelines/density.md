@@ -77,8 +77,9 @@ These apply to every compact table; the node table is the reference case.
   a failed measurement is a word ("超时"), not a red number.
 - **N15** Rows are separated by one hairline (`--separator`), with no
   zebra stripes and no vertical rules. Hover is `--fill-1`; the selected row
-  is `--accent-soft` (the system selection colour on native tables), and
-  stays readable when the table loses focus.
+  is `--accent-soft` (the system selection colour on native tables; dark
+  22% indigo, 1.3–1.4:1 against the surface so it reads next to a hover),
+  and stays readable when the table loses focus.
 - **N16** The header is sticky and is the sort control: a click sorts,
   a second click reverses, an arrow shows the state. Sorting is stable, is
   remembered per table, and a live table that is sorted keeps its order as
