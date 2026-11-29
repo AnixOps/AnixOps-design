@@ -40,6 +40,7 @@ module.exports = {
         "accent-fill-hover": "var(--accent-fill-hover)",
         "on-accent": "var(--on-accent)",
         "accent-soft": "var(--accent-soft)",
+        selection: "var(--selection)",
         success: "var(--success)",
         "success-soft": "var(--success-soft)",
         warning: "var(--warning)",

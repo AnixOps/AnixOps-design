@@ -5,6 +5,20 @@ All notable changes to AnixOps Design. Versions follow
 
 ## Unreleased
 
+### Changed
+
+- Dark selected state was too faint (`--accent-soft` 18%: 1.21:1 against
+  `--bg`, 1.32:1 against `--bg-elevated`, 1.07:1 against a hover). Dark
+  `--accent-soft` is now `rgba(129, 140, 248, 0.22)` (1.30 / 1.42:1, 1.15–1.18:1
+  against a hover). To keep every text colour at 4.5:1 on it, dark `accent`
+  and `info` `#8994F8` → `#98A2FA`, `accent-hover` `#949EFA` → `#A4ACFB`,
+  `danger` `#FF6D62` → `#FF776C`. Light is unchanged.
+- New token `--selection` for text selection in the terminal and other text
+  surfaces: dark `rgba(129, 140, 248, 0.34)` (1.66:1 over `--bg`), light
+  `rgba(79, 91, 232, 0.10)` (same as `--accent-soft`). `scripts/contrast.py`
+  checks the ANSI foregrounds on it (4.5:1 default and dim, 3:1 coloured).
+  The generated outputs for every platform carry the new token.
+
 ### Added
 
 - `legal/terms.zh-CN.md` 2.2.0: section 1 gains 「提供地区」. The AnixOps

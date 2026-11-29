@@ -34,6 +34,7 @@ class AnixOpsColors extends ThemeExtension<AnixOpsColors> {
     required this.accentFillHover,
     required this.onAccent,
     required this.accentSoft,
+    required this.selection,
     required this.success,
     required this.successSoft,
     required this.warning,
@@ -75,6 +76,7 @@ class AnixOpsColors extends ThemeExtension<AnixOpsColors> {
   final Color accentFillHover;
   final Color onAccent;
   final Color accentSoft;
+  final Color selection;
   final Color success;
   final Color successSoft;
   final Color warning;
@@ -116,6 +118,7 @@ class AnixOpsColors extends ThemeExtension<AnixOpsColors> {
     accentFillHover: Color(0xFF4350DD),
     onAccent: Color(0xFFFFFFFF),
     accentSoft: Color(0x1A4F5BE8),
+    selection: Color(0x1A4F5BE8),
     success: Color(0xFF1A7537),
     successSoft: Color(0x1A1A7F37),
     warning: Color(0xFFA24F00),
@@ -152,22 +155,23 @@ class AnixOpsColors extends ThemeExtension<AnixOpsColors> {
     label1: Color(0xFFF5F5F7),
     label2: Color(0xFFA1A1A6),
     label3: Color(0xFF8E8E93),
-    accent: Color(0xFF8994F8),
-    accentHover: Color(0xFF949EFA),
+    accent: Color(0xFF98A2FA),
+    accentHover: Color(0xFFA4ACFB),
     accentFill: Color(0xFF5B63E6),
     accentFillHover: Color(0xFF5058DC),
     onAccent: Color(0xFFFFFFFF),
-    accentSoft: Color(0x2E818CF8),
+    accentSoft: Color(0x38818CF8),
+    selection: Color(0x57818CF8),
     success: Color(0xFF30D158),
     successSoft: Color(0x2930D158),
     warning: Color(0xFFFF9F0A),
     warningSoft: Color(0x29FF9F0A),
-    danger: Color(0xFFFF6D62),
+    danger: Color(0xFFFF776C),
     dangerFill: Color(0xFFE0242F),
     dangerFillHover: Color(0xFFC8102E),
     dangerSoft: Color(0x29FF453A),
     onDanger: Color(0xFFFFFFFF),
-    info: Color(0xFF8994F8),
+    info: Color(0xFF98A2FA),
     chart1: Color(0xFF818CF8),
     chart2: Color(0xFF22D3EE),
     chart3: Color(0xFFA78BFA),
@@ -181,7 +185,7 @@ class AnixOpsColors extends ThemeExtension<AnixOpsColors> {
   );
 
   @override
-  AnixOpsColors copyWith({Color? bg, Color? bgElevated, Color? bgGrouped, Color? fill1, Color? fill2, Color? fill3, Color? separator, Color? separatorStrong, Color? material, Color? materialSidebar, Color? label1, Color? label2, Color? label3, Color? accent, Color? accentHover, Color? accentFill, Color? accentFillHover, Color? onAccent, Color? accentSoft, Color? success, Color? successSoft, Color? warning, Color? warningSoft, Color? danger, Color? dangerFill, Color? dangerFillHover, Color? dangerSoft, Color? onDanger, Color? info, Color? chart1, Color? chart2, Color? chart3, Color? chart4, Color? chart5, Color? chart6, Color? chart7, Color? chart8, Color? shadowColor, Color? highlight}) {
+  AnixOpsColors copyWith({Color? bg, Color? bgElevated, Color? bgGrouped, Color? fill1, Color? fill2, Color? fill3, Color? separator, Color? separatorStrong, Color? material, Color? materialSidebar, Color? label1, Color? label2, Color? label3, Color? accent, Color? accentHover, Color? accentFill, Color? accentFillHover, Color? onAccent, Color? accentSoft, Color? selection, Color? success, Color? successSoft, Color? warning, Color? warningSoft, Color? danger, Color? dangerFill, Color? dangerFillHover, Color? dangerSoft, Color? onDanger, Color? info, Color? chart1, Color? chart2, Color? chart3, Color? chart4, Color? chart5, Color? chart6, Color? chart7, Color? chart8, Color? shadowColor, Color? highlight}) {
     return AnixOpsColors(
       bg: bg ?? this.bg,
       bgElevated: bgElevated ?? this.bgElevated,
@@ -202,6 +206,7 @@ class AnixOpsColors extends ThemeExtension<AnixOpsColors> {
       accentFillHover: accentFillHover ?? this.accentFillHover,
       onAccent: onAccent ?? this.onAccent,
       accentSoft: accentSoft ?? this.accentSoft,
+      selection: selection ?? this.selection,
       success: success ?? this.success,
       successSoft: successSoft ?? this.successSoft,
       warning: warning ?? this.warning,
@@ -248,6 +253,7 @@ class AnixOpsColors extends ThemeExtension<AnixOpsColors> {
       accentFillHover: Color.lerp(accentFillHover, other.accentFillHover, t)!,
       onAccent: Color.lerp(onAccent, other.onAccent, t)!,
       accentSoft: Color.lerp(accentSoft, other.accentSoft, t)!,
+      selection: Color.lerp(selection, other.selection, t)!,
       success: Color.lerp(success, other.success, t)!,
       successSoft: Color.lerp(successSoft, other.successSoft, t)!,
       warning: Color.lerp(warning, other.warning, t)!,

@@ -69,6 +69,12 @@ for theme in ("light", "dark"):
         for fill in fills:
             for bg in TEXT_BGS:
                 PAIRS.append((theme, fg, f"{fill}/{bg}", 4.5))
+    # Terminal text selection, dark (selection over bg; light keeps accent-soft strength): the text it covers keeps 4.5:1 for the default and
+    # dim foregrounds and 3:1 for the coloured ANSI foregrounds and the muted hint colour.
+    for fg, target in [] if theme == "light" else [("label-1", 4.5), ("label-2", 4.5), ("label-3", 3.0), ("accent", 3.0), ("accent-hover", 3.0),
+                       ("success", 3.0), ("warning", 3.0), ("danger", 3.0), ("chart-2", 3.0), ("chart-3", 3.0),
+                       ("chart-4", 3.0), ("chart-6", 3.0), ("chart-7", 3.0)]:
+        PAIRS.append((theme, fg, "selection/bg", target))
     PAIRS += [
         (theme, "on-accent", "accent-fill", 4.5),
         (theme, "on-accent", "accent-fill-hover", 4.5),
