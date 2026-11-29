@@ -7,6 +7,11 @@ All notable changes to AnixOps Design. Versions follow
 
 ### Changed
 
+- `legal/terms.zh-CN.md` 2.2.1: section 1 「提供地区」 no longer says the
+  download channels we run refuse requests from mainland China. GitHub
+  Pages cannot refuse requests by country, so the sentence was not true of
+  every channel; the blocking itself is unchanged. Wording only (patch), no
+  new consent.
 - `guidelines/alignment.md` G7 measures the space above the first row and below the last row against that row's own padding, so sections that mix one-line and two-line rows are measured correctly; with rows of one height the rule is unchanged.
 - `guidelines/density.md` N9 names its widths as the defaults that N17's "恢复默认 / Reset" returns to. N17: where the native table draws its own header menu and takes no added items (SwiftUI `Table` on macOS), that menu is used unchanged and Reset is in the page's "more" menu. N18 / N29: group rows are sticky where the native table pins them; a table without that API (SwiftUI `Table` on macOS 14) keeps its group rows in place instead of reaching into the underlying view.
 - `guidelines/live-data.md` L17 states that its column order replaces N8 for the request list while N9, N15 and N17 still apply.
