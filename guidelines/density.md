@@ -58,7 +58,9 @@ These apply to every compact table; the node table is the reference case.
   checkboxes, where used, lead.
 - **N9** One column is flexible, the name; it takes the spare width and
   truncates. Every other column has a fixed or content width with a stated
-  minimum, so numbers never jump sideways when data changes.
+  minimum, so numbers never jump sideways when data changes. These are the
+  default widths: a width the user drags (N17) is kept, and "恢复默认 / Reset"
+  returns to them.
 - **N10** Numbers are right-aligned, tabular
   ([`typography.md`](typography.md)) and share one unit per column, named in
   the header when it never changes ("延迟 ms") and beside the value when it
@@ -90,10 +92,16 @@ These apply to every compact table; the node table is the reference case.
 - **N17** Column widths, order and visibility are the user's to change
   (drag, and a header context menu that is also in the page's "more" menu),
   remembered per table, with "恢复默认 / Reset" in the same menu. The name
-  column cannot be hidden.
+  column cannot be hidden. Where the native table draws its own header
+  menu and takes no added items (SwiftUI `Table` on macOS), that system menu
+  is used unchanged and "恢复默认 / Reset" is in the page's "more" menu.
 - **N18** Grouping (by subscription, by region, by host) uses sticky
   group rows in the section-header style with a count; a group collapses
   with its disclosure and by keyboard ([`keyboard.md`](keyboard.md)).
+  Group rows are sticky where the platform's native table pins them; a
+  native table that cannot (SwiftUI `Table` on macOS 14, which has no API
+  for it) keeps its group rows in place rather than reaching into the
+  underlying view, and everything else in this rule and N29 still holds.
 - **N19** A table that can hold more than a few hundred rows is
   virtualised and keeps scrolling at the display's frame rate; filtering and
   sorting 10 000 rows shows its result within 100 ms.
@@ -158,7 +166,7 @@ network member list of AnixOps Net is the reference case.
   at most three others, plus "不分组 / None", in one "分组 / Group by"
   control at page scope (S2). Groups never nest inside groups.
 - **N29** A group header states the group's name and its count
-  ("欧洲 · 9 台"), is sticky, and folds its rows. A folded header becomes
+  ("欧洲 · 9 台"), is sticky (as N18 allows), and folds its rows. A folded header becomes
   a one-line summary: the count, the worst status inside it (N33) and the
   one metric that matters for the group. The group the user is in, or
   the one that needs attention, opens unfolded; the rest open folded.
