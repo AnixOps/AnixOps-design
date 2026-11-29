@@ -6,6 +6,8 @@ not by taste and not by a user setting. There are two tiers.
 Rules are numbered (`N1`, …) like those in [`actions.md`](actions.md):
 a number is never reused or renumbered.
 
+Activity and request pages follow [`live-data.md`](live-data.md) on top of these tiers.
+
 ## 1. The two tiers
 
 | | **Comfortable** | **Compact** |
