@@ -7,6 +7,7 @@ All notable changes to AnixOps Design. Versions follow
 
 ### Changed
 
+- `guidelines/live-data.md` L17 states that its column order replaces N8 for the request list while N9, N15 and N17 still apply.
 - `guidelines/live-data.md` L17: column drop order for narrow list panes (timeline, duration, rule), no sideways scrolling, 24-hour time, hostnames truncate in the middle instead of wrapping.
 - Dark selected state was too faint (`--accent-soft` 18%: 1.21:1 against
   `--bg`, 1.32:1 against `--bg-elevated`, 1.07:1 against a hover). Dark
