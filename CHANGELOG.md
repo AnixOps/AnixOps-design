@@ -7,6 +7,7 @@ All notable changes to AnixOps Design. Versions follow
 
 ### Changed
 
+- `guidelines/live-data.md` L17: column drop order for narrow list panes (timeline, duration, rule), no sideways scrolling, 24-hour time, hostnames truncate in the middle instead of wrapping.
 - Dark selected state was too faint (`--accent-soft` 18%: 1.21:1 against
   `--bg`, 1.32:1 against `--bg-elevated`, 1.07:1 against a hover). Dark
   `--accent-soft` is now `rgba(129, 140, 248, 0.22)` (1.30 / 1.42:1, 1.15–1.18:1
