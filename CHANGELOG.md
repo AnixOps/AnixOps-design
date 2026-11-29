@@ -7,6 +7,7 @@ All notable changes to AnixOps Design. Versions follow
 
 ### Changed
 
+- `guidelines/alignment.md` G7 measures the space above the first row and below the last row against that row's own padding, so sections that mix one-line and two-line rows are measured correctly; with rows of one height the rule is unchanged.
 - `guidelines/density.md` N9 names its widths as the defaults that N17's "恢复默认 / Reset" returns to. N17: where the native table draws its own header menu and takes no added items (SwiftUI `Table` on macOS), that menu is used unchanged and Reset is in the page's "more" menu. N18 / N29: group rows are sticky where the native table pins them; a table without that API (SwiftUI `Table` on macOS 14) keeps its group rows in place instead of reaching into the underlying view.
 - `guidelines/live-data.md` L17 states that its column order replaces N8 for the request list while N9, N15 and N17 still apply.
 - `guidelines/live-data.md` L17: column drop order for narrow list panes (timeline, duration, rule), no sideways scrolling, 24-hour time, hostnames truncate in the middle instead of wrapping.

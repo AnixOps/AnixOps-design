@@ -47,9 +47,12 @@ renumbered, so a review and a CI failure can cite it.
 - **G6** A row's content is centred vertically: the space above the first
   line of text equals the space below the last line. Rows of the same kind in
   one section have the same height.
-- **G7** A section's padding matches its rows: the space above the first row
-  and below the last row equals the row spacing inside the section, and the
-  leading padding equals the trailing padding.
+- **G7** A section's padding matches its rows: the section adds no space of
+  its own above the first row or below the last row, so the space above the
+  first row's text equals that row's own padding (the space below its text),
+  and likewise for the last row. With rows of one height this is the row
+  spacing inside the section. The leading padding equals the trailing
+  padding.
 - **G8** A key-value row puts the label and the value on one baseline and
   one vertical centre, in the same font size. The value uses the system font;
   only addresses, domain names, keys and other identifiers use the monospaced
