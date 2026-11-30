@@ -7,6 +7,7 @@ All notable changes to AnixOps Design. Versions follow
 
 ### Changed
 
+- `guidelines/macos-structure.md` X9: the hover highlight applies to rows the app draws itself. A native `Table` or `List` keeps the system behaviour, which highlights the selection but not the row under the pointer (Finder, Mail), so no hover layer is added on top of it.
 - `guidelines/live-data.md` L20: the footer states the selection and the totals only (已选 S 条 · 共 M 条 · 合计 ▲ … ▼ …, with 共 M 条（全部 N 条） when a filter hides rows), not the active count, in line with macos-structure X8.
 - `legal/terms.zh-CN.md` 2.2.1: section 1 「提供地区」 no longer says the
   download channels we run refuse requests from mainland China. GitHub

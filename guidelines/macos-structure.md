@@ -116,7 +116,9 @@ UI strings stay in Chinese, as in the product.
 - **X9** Mac interaction is complete: table rows have a context menu that
   matches the toolbar and inspector actions, the `Delete` key deletes
   (`.onDeleteCommand`; deletion is still confirmed as in `actions.md` D1 and
-  D2), and rows highlight on hover. The main window accepts a dropped
+  D2), and rows that the app draws itself (not a native `Table` or `List`)
+  highlight on hover; a native `Table` keeps the system behaviour, which has
+  no hover highlight (Finder, Mail). The main window accepts a dropped
   subscription link or configuration file as an import. `.swipeActions` never
   appears on macOS.
   - Reason: right click, `Delete` and drag and drop are gestures a Mac user
