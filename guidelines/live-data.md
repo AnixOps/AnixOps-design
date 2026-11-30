@@ -109,9 +109,10 @@ chart, chip and row. Values are tokens, never hex.
   glance; it is not a precise axis and carries no labels.
 - **L19** The status stripe is 3 pt at the row's leading edge: `success`
   active, `label-3` ended, `danger` failed or rejected.
-- **L20** A footer states what the list shows: 显示 N 条中的 M 条 ·
-  活跃 K · 合计 ▲ … ▼ …. Recording can be paused (S scope: page); paused
-  state is shown in the footer, not as a dialog.
+- **L20** A footer states the selection and the totals only: 已选 S 条 ·
+  共 M 条 · 合计 ▲ … ▼ …, with 共 M 条（全部 N 条） when a filter hides rows;
+  no count of active connections. Recording can be paused (S scope: page);
+  paused state is shown in the footer, not as a dialog.
 - **L21** On a phone each row has two lines: host and duration, then the
   route chip (with node), the rule in `--label-3` and the bytes. Grouping
   is by site; a phone does not show apps it cannot identify.

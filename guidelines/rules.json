@@ -887,7 +887,7 @@
       "id": "live-data:L20",
       "file": "guidelines/live-data.md",
       "section": "4. Request page",
-      "text": "A footer states what the list shows: 显示 N 条中的 M 条 · 活跃 K · 合计 ▲ … ▼ …."
+      "text": "A footer states the selection and the totals only: 已选 S 条 · 共 M 条 · 合计 ▲ … ▼ …, with 共 M 条（全部 N 条） when a filter hides rows; no count of active connections."
     },
     {
       "id": "live-data:L21",

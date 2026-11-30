@@ -7,6 +7,7 @@ All notable changes to AnixOps Design. Versions follow
 
 ### Changed
 
+- `guidelines/live-data.md` L20: the footer states the selection and the totals only (已选 S 条 · 共 M 条 · 合计 ▲ … ▼ …, with 共 M 条（全部 N 条） when a filter hides rows), not the active count, in line with macos-structure X8.
 - `legal/terms.zh-CN.md` 2.2.1: section 1 「提供地区」 no longer says the
   download channels we run refuse requests from mainland China. GitHub
   Pages cannot refuse requests by country, so the sentence was not true of
