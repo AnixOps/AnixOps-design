@@ -1031,7 +1031,7 @@
       "id": "macos-structure:X9",
       "file": "guidelines/macos-structure.md",
       "section": "4. Interaction, size and density",
-      "text": "Mac interaction is complete: table rows have a context menu that matches the toolbar and inspector actions, the Delete key deletes (.onDeleteCommand; deletion is still confirmed as in actions.md D1 and D2), and rows highlight on hover."
+      "text": "Mac interaction is complete: table rows have a context menu that matches the toolbar and inspector actions, the Delete key deletes (.onDeleteCommand; deletion is still confirmed as in actions.md D1 and D2), and rows that the app draws itself (not a native Table or List) highlight on hover; a native Table keeps the system behaviour, which has no hover highlight (Finder, Mail)."
     },
     {
       "id": "motion:M1",
