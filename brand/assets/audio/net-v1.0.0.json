@@ -1,0 +1,71 @@
+{
+  "product": "net",
+  "key": "A lydian",
+  "tier": "client",
+  "bpm": 104,
+  "growth_ratio": 1.0,
+  "arp_hits": 7,
+  "ornaments": 1,
+  "kick_hits": 3,
+  "hat_hits": 7,
+  "bass_hits": 4,
+  "development": "retrograde",
+  "progression": [
+    0,
+    2,
+    5,
+    3
+  ],
+  "voicing": [
+    4,
+    6,
+    8,
+    9
+  ],
+  "arp_rotation": 1,
+  "hat_rotation": 1,
+  "arp_order": [
+    8,
+    6,
+    4,
+    0
+  ],
+  "major": [
+    1
+  ],
+  "bars": 34,
+  "stats": {
+    "from": "73c9ff317debab23e8dfc6cf71b6c68887500617",
+    "to": "v1.0.0",
+    "commit": "8c733308c9782ccbb5d64b9580b292ae9d59acf1",
+    "commits": 499,
+    "insertions": 219320,
+    "deletions": 8,
+    "days": 141,
+    "types": {
+      "i": 54,
+      "docs": 28,
+      "mac": 18,
+      "release": 4,
+      "windows": 10,
+      "feat": 55,
+      "client": 9,
+      "anixops": 2,
+      "fix": 60,
+      "ci": 13,
+      "kernel": 2,
+      "chore": 6,
+      "perf": 2,
+      "engine": 1,
+      "ios": 2,
+      "build": 1,
+      "refactor": 1
+    },
+    "lang": {
+      "backend": 0.268,
+      "frontend": 0.077,
+      "config": 0.072,
+      "other": 0.583
+    }
+  }
+}
