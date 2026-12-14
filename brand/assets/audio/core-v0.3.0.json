@@ -1,0 +1,78 @@
+{
+  "product": "core",
+  "key": "B ionian",
+  "tier": "server",
+  "bpm": 86,
+  "growth_ratio": 0.751,
+  "arp_hits": 12,
+  "ornaments": 1,
+  "kick_hits": 5,
+  "hat_hits": 4,
+  "bass_hits": 3,
+  "development": "retrograde",
+  "progression": [
+    0,
+    4,
+    5,
+    3
+  ],
+  "voicing": [
+    4,
+    6,
+    8,
+    9
+  ],
+  "arp_rotation": 8,
+  "hat_rotation": 6,
+  "arp_order": [
+    6,
+    4,
+    8,
+    0
+  ],
+  "major": [
+    0,
+    3
+  ],
+  "bars": 34,
+  "stats": {
+    "from": "v0.2.0",
+    "to": "v0.3.0",
+    "commit": "6790d8675309d5d2cb719a5fcee4acca69735663",
+    "commits": 382,
+    "insertions": 300037,
+    "deletions": 99492,
+    "days": 33,
+    "types": {
+      "release": 2,
+      "docs": 64,
+      "anixops": 13,
+      "mesh": 1,
+      "platform": 5,
+      "fix": 7,
+      "chore": 8,
+      "engine": 17,
+      "anixcore": 1,
+      "capture": 1,
+      "fuzz": 1,
+      "node": 8,
+      "feat": 56,
+      "test": 3,
+      "ci": 8,
+      "perf": 8,
+      "mitm": 5,
+      "tls": 6,
+      "outbound": 12,
+      "inbound": 7,
+      "local": 1,
+      "rule": 1,
+      "interop": 2
+    },
+    "lang": {
+      "backend": 0.868,
+      "frontend": 0.008,
+      "config": 0.037,
+      "other": 0.086
+    }
+  }
+}
