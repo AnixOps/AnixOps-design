@@ -1,0 +1,63 @@
+{
+  "product": "core",
+  "key": "G# lydian",
+  "tier": "server",
+  "bpm": 86,
+  "growth_ratio": 0.837,
+  "arp_hits": 12,
+  "ornaments": 3,
+  "kick_hits": 5,
+  "hat_hits": 6,
+  "bass_hits": 3,
+  "development": "inversion",
+  "progression": [
+    0,
+    4,
+    5,
+    3
+  ],
+  "voicing": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "arp_rotation": 10,
+  "hat_rotation": 14,
+  "arp_order": [
+    4,
+    6,
+    0,
+    8
+  ],
+  "major": [
+    0,
+    6
+  ],
+  "bars": 34,
+  "stats": {
+    "from": "v0.5.3",
+    "to": "v0.6.0",
+    "commit": "f5280456175bc62f7a550817fbe51aeb891de0f9",
+    "commits": 94,
+    "insertions": 87981,
+    "deletions": 17171,
+    "days": 7,
+    "types": {
+      "fix": 8,
+      "test": 8,
+      "ci": 13,
+      "feat": 26,
+      "docs": 13,
+      "refactor": 2,
+      "build": 2,
+      "formal": 1
+    },
+    "lang": {
+      "backend": 0.838,
+      "frontend": 0.0,
+      "config": 0.03,
+      "other": 0.133
+    }
+  }
+}

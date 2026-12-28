@@ -1,0 +1,70 @@
+{
+  "product": "core",
+  "key": "F# lydian",
+  "tier": "server",
+  "bpm": 86,
+  "growth_ratio": 0.942,
+  "arp_hits": 12,
+  "ornaments": 0,
+  "kick_hits": 5,
+  "hat_hits": 4,
+  "bass_hits": 4,
+  "development": "inversion",
+  "progression": [
+    3,
+    4,
+    2,
+    5
+  ],
+  "voicing": [
+    4,
+    6,
+    8,
+    9
+  ],
+  "arp_rotation": 9,
+  "hat_rotation": 13,
+  "arp_order": [
+    6,
+    4,
+    8,
+    0
+  ],
+  "major": [
+    0,
+    4
+  ],
+  "bars": 34,
+  "stats": {
+    "from": "v0.3.0",
+    "to": "v0.4.0",
+    "commit": "96e6503a254c03ae9fcb6791f12778cdaed6da21",
+    "commits": 131,
+    "insertions": 47833,
+    "deletions": 2969,
+    "days": 9,
+    "types": {
+      "docs": 19,
+      "fix": 2,
+      "mesh": 20,
+      "release": 1,
+      "ci": 3,
+      "test": 3,
+      "security": 1,
+      "anixops": 6,
+      "deps": 2,
+      "audit": 1,
+      "openwrt": 2,
+      "outbound": 1,
+      "engine": 1,
+      "perf": 1,
+      "feat": 2
+    },
+    "lang": {
+      "backend": 0.802,
+      "frontend": 0.005,
+      "config": 0.123,
+      "other": 0.071
+    }
+  }
+}
