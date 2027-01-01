@@ -50,6 +50,15 @@ check their string tables in CI (the AnixOps Net client: `ui_lint.py` U7, U8).
 - **W6 At most two sentences per string**, one where possible. Labels,
   buttons, titles and column headers are a word or a short phrase without a
   full stop.
+  A string has at most three clauses, counting those set off by a semicolon
+  (; ；), and is at most 80 Chinese characters or 200 English characters,
+  placeholders not counted. Legal and consent text, data and permission
+  disclosures, destructive confirmations and syntax references may go over,
+  each registered with its reason in the product's check. Never meet a limit
+  with clipped wording or a comma splice.
+  Interface copy does not name implementation parts (engine, tunnel
+  extension, loopback, memory, daemon, socket, protocol stack, thread,
+  sandbox, IPC); it uses the names the interface already uses.
 - **W7 Fixed patterns.** Empty state 「暂无节点」 / "No nodes". Status
   「已连接」「正在连接」「未连接」 / "Connected", "Connecting", "Not connected".
   Failure 「导入失败：证书已过期」 / "Import failed: the certificate has
